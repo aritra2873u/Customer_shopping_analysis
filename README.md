@@ -37,6 +37,8 @@ The project includes different charts to understand shopping data, including:
 - Histograms
 - Count Plots
 - Distribution Plots
+## References
+https://www.kaggle.com/datasets/mehmettahiraslan/customer-shopping-dataset
 
 ## 👨‍💻 Author
 **Aritra Chakrabarty**
